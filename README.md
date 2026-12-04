@@ -158,4 +158,4 @@ cancelamento sem protocolo.
 
 ## Aviso
 
-Projeto acadêmico. Não substitui avaliação médica. Em emergência, ligue 192.
+Projeto acadêmico.
