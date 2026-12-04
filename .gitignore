@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+clinica_agent/.env
+.pytest_cache/
+data/*.json
+data/*.tmp
+logs/sessao_*.log
+.adk/
